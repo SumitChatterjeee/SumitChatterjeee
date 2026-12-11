@@ -1,16 +1,10 @@
 # 👋 Hi, I'm Sumit
 
-### Backend-Focused Software Engineer | Java • Spring Boot • AI
+### Ai Full Stack Engineer
 
-I'm a **Bachelor of Computer Applications student and backend-focused software developer** interested in building scalable, maintainable systems and AI-powered applications.
+**A Full Stack Engineer who can Develop anything from scratch , Having 1+ years of Experience in Development ,Flexible in nature ,Open to learn.
 
-I primarily work with **Java, Spring Boot, REST APIs, databases, microservices, and Docker**, and I also build applications integrating **LLMs, RAG, and AI orchestration**.
-
-Currently seeking an **entry-level Backend Engineer / Software Engineer** role where I can contribute to real-world products and grow as an engineer.
-
----
-
-## 🚀 What I Build
+## Worked with Java , Spring boot , React , PHP, Laravel , And so on
 
 - 🔹 Backend systems with **Java & Spring Boot**
 - 🔹 REST APIs and service-oriented architectures
